@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+# local state & secrets — never commit
+config.json
+ledger.json
+.env
+ai-collab-raw/

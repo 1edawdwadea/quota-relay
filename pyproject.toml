@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quota-relay"
+version = "0.1.0"
+description = "Quota-aware router across free OpenAI-compatible AI APIs (zero dependencies)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "kimijadam62-collab" }]
+keywords = ["llm", "openai-compatible", "free-api", "router", "quota"]
+
+[project.scripts]
+quota-relay = "quota_relay.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["quota_relay*"]
