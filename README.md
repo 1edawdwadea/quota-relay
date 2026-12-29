@@ -15,7 +15,7 @@ QuotaRelay 是一个开源 Python 工具，聚合多款免费 AI 接口，支持
 ## 快速开始
 
 ```bash
-git clone https://github.com/kimijadam62-collab/quota-relay.git
+git clone https://github.com/1edawdwadea/quota-relay.git
 cd quota-relay
 
 # 1. 生成配置（内置 Coarena / 阿里云百炼 / 七牛 Conatus / AMD Radeon 预设）
